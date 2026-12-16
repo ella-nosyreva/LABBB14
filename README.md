@@ -27,9 +27,10 @@
 
 ### Блок-схема
 
-![Блок-схема алгоритма](Lab14_AlgSchema.svg)
+<img width="478" height="496" alt="Диаграмма без названия drawio (1)" src="https://github.com/user-attachments/assets/1ef8f454-f657-458d-b4df-4e9cc593811c" />
 
-*Исходный код схемы для draw.io: [Lab14_AlgSchema.drawio](Lab14_AlgSchema.drawio)*
+
+*Исходный код схемы для draw.io: [Shema.drawio](Shema.drawio)*
 
 ---
 
